@@ -1,1 +1,1 @@
-global.character = "zingaling"
+global.character = "unselected"

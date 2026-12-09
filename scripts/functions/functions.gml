@@ -260,3 +260,23 @@ ozingaling.image_angle = point_direction(x, y, mouse_x, mouse_y)
 
 draw_self()
 }
+
+//////////////////////////////////////
+
+function button() { //this happens in a button's step event when it is touching a cursor.
+	
+	if !variable_instance_exists(self, "ogsize") {
+		
+	if image_xscale = 1 { playsound(soundclick) }
+	image_xscale = 1.001
+	image_yscale = 1.001
+	
+	} else {
+		
+	if image_xscale = ogsize { playsound(soundclick) }
+	image_xscale = bigsize
+	image_yscale = bigsize
+	
+	}
+	
+}
