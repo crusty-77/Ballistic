@@ -1,2 +1,2 @@
 shooting = false
-sprite_index = szingaling_idle
+sprite_index = idlesprite

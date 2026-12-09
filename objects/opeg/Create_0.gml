@@ -7,4 +7,7 @@ rarechance = irandom_range(1, 100)
 if rarechance = 100 { sprite_index = speg_gubby }
 
 randompegposition()
+
+move = true
+yspd = 33
 while place_meeting(x, y, opeg) { randompegposition() }

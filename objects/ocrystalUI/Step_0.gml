@@ -1,0 +1,1 @@
+if oyomo.alarm[2] <= -1 { instance_destroy() }
