@@ -1,0 +1,10 @@
+draw_set_font(fontdefault)
+draw_set_color(c_white)
+draw_text(x, y, "i did this last minute lmao")
+draw_text(x, y+seperate, "ZIPPAH- artist, designed Yomo")
+draw_text(x, y+seperate*2, "CRUSTY77- programmer/game designer, designed Carl")
+draw_text(x, y+seperate*3, "LOBO- composer, designed Zingaling")
+draw_text(x, y+seperate*4, "BUG- animator, designed Frickface")
+draw_text(x, y+seperate*5, "KB- voices the announcer")
+
+draw_text(x, y+seperate*7, "want to support one of these people? click the plus next to their name!")

@@ -13,6 +13,7 @@ switch global.character {
 	audio_sound_gain(song3, 1, 500)
 	audio_sound_gain(song4, 0, 500)
 	audio_sound_gain(song5, 0, 500)
+	//playsound(sound_yomo)
 	break;
 	
 	case "carl":
@@ -20,6 +21,7 @@ switch global.character {
 	audio_sound_gain(song3, 0, 500)
 	audio_sound_gain(song4, 1, 500)
 	audio_sound_gain(song5, 0, 500)
+	//playsound(sound_carl)
 	break;
 	
 	case "zingaling":
@@ -27,6 +29,7 @@ switch global.character {
 	audio_sound_gain(song3, 0, 500)
 	audio_sound_gain(song4, 0, 500)
 	audio_sound_gain(song5, 1, 500)
+	//playsound(sound_zingaling)
 	break;
 	
 }

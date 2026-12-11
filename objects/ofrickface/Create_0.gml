@@ -1,6 +1,6 @@
 shooting = false
 shootsprite = syomo_idle
-idlesprite = syomo_idle
+idlesprite = sfrickface_idle
 chargesprite = szingaling_charge
 
 abilitycan = true

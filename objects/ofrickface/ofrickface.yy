@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"syomo_idle",
-    "path":"sprites/syomo_idle/syomo_idle.yy",
+    "name":"sfrickface_idle",
+    "path":"sprites/sfrickface_idle/sfrickface_idle.yy",
   },
   "spriteMaskId":null,
   "visible":true,

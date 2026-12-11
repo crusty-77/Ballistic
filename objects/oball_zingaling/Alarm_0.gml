@@ -1,5 +1,5 @@
 ballalarm0()
-var chance = irandom_range(1, 4)
+var chance = irandom_range(1, 3)
 if chance = 1 {
 	var ball = instance_create_layer(x, y, layer, oball_urchin)
 		ball.launched = true
@@ -7,3 +7,5 @@ if chance = 1 {
 		ball.yspd = random_range(-3, -6)*-yspd/4.5
 		ball.gravenabled = true
 	}
+pegsgot++
+if pegsgot = 2 or pegsgot = 4 or pegsgot = 6 { ballstogive++ }

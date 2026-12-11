@@ -1,7 +1,7 @@
 if shooting { image_angle = point_direction(x, y, mouse_x, mouse_y) }
  else { image_angle = 0 }
  
-if keyboard_check_pressed(vk_space) and abilitycan {
+if keyboard_check_pressed(vk_space) and abilitycan and !ogame.gameover {
 	
 	if ballmode = true {
 abilitycan = false

@@ -1,0 +1,2 @@
+description = "NOTE: due to schedule conflicts, schoolwork, and other timewasters, our team did not get to work on this project as much as we hoped to be able to. We apologize for the resulting lack of polish. (the game is still good though)"
+//was about to put this on the title screen before realizing that would just kinda be telling retro "this game sucks ass lmaooo"

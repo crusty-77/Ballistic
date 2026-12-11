@@ -37,8 +37,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sbomb_UI",
-    "path":"sprites/sbomb_UI/sbomb_UI.yy",
+    "name":"sbombpeg",
+    "path":"sprites/sbombpeg/sbombpeg.yy",
   },
   "spriteMaskId":null,
   "visible":true,

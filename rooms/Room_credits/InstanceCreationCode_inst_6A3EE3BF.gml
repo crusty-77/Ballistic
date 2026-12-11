@@ -1,0 +1,1 @@
+link = "https://kb-newgrounds.newgrounds.com/"

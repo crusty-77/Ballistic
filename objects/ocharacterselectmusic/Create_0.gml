@@ -1,3 +1,5 @@
+audio_stop_all()
+
 song1 = audio_play_sound(charselectbasic, 0, true)
 	audio_sound_loop(song1, true)
 	///////////////////////////////////

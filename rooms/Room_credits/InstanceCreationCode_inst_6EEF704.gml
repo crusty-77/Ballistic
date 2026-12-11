@@ -1,0 +1,1 @@
+link = "https://z1ppah.newgrounds.com/"

@@ -7,6 +7,13 @@ if position_meeting(mouse_x, mouse_y, self) {
 		
 		global.character = "frickface"
 		ocharacterselectmusic.alarm[0] = 1
+		
+		ocharacterpreviewthing.sprite_index = sfrickface_idle
+		
+		odescriptionsquare.title = "FRICKFACE"
+		odescriptionsquare.description =
+		"ABILITY- Every ball onscreen spawns an explosion, which destroys nearby pegs. (10 second cooldown)"
+		playsound(sound_frickface)
 	}
 	
 } else {

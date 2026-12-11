@@ -124,7 +124,15 @@ function bright_set(amount) {
 //////////////////////////////////////////
 
 function ballstep() {
-	if mouse_check_button(mb_left) and launched = false and spd < maxspd { spd += 0.5 }
+	if mouse_check_button(mb_left) and launched = false and spd < maxspd {
+		spd += 0.5
+		launchpitch += 0.01
+		audio_sound_pitch(chargesound, launchpitch)
+		}
+	if mouse_check_button(mb_left) and launched = false and !audio_is_playing(soundcharge) {
+		chargesound = audio_play_sound(soundcharge, 0, true)
+		audio_sound_pitch(chargesound, launchpitch)
+	}
 
 if mouse_check_button_released(mb_left) and launched = false { //launch the ball when you left click
 	
@@ -141,6 +149,9 @@ if mouse_check_button_released(mb_left) and launched = false { //launch the ball
 	ozingaling.sprite_index = ozingaling.shootsprite
 	ozingaling.alarm[0] = 10
 	
+	audio_stop_sound(soundcharge)
+	playsound(soundthrow)
+	
 }
 
 else if launched = true {
@@ -148,15 +159,10 @@ else if launched = true {
 x += xspd
 y += yspd
 image_angle -= xspd*0.2
+if abs(xspd) + abs(yspd) >= 35 { trail(0.1) }
 
 if gravenabled { yspd += grav }
 
-}
-
-if keyboard_check_pressed(ord("R")) {
-	
-	room_restart()
-	
 }
 
 if y > room_height { instance_destroy() }
@@ -214,6 +220,9 @@ pegref = 0
 pegpitch = 0.9
 scoreadd = 100
 scoregrowth = 10
+
+chargesound = 0
+launchpitch = 1
 
 timesincelasthit = 0
 lastpeghit_x = 0
@@ -278,5 +287,18 @@ function button() { //this happens in a button's step event when it is touching 
 	image_yscale = bigsize
 	
 	}
+	
+}
+
+//////////////////////////////////////////
+
+function trail(fade) { //an easy way to apply a trail of afterimages to anything
+	
+	var trail = instance_create_layer(x, y, "Instances1", otrail)
+	trail.sprite_index = sprite_index
+	trail.image_xscale = image_xscale
+	trail.image_yscale = image_yscale
+	trail.image_angle = image_angle
+	trail.fade = fade
 	
 }

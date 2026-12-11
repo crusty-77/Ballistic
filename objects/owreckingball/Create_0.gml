@@ -7,4 +7,13 @@ xspd = 0
 yspd = 0
 swingspd = 0
 
-function whenkillpeg() {}
+scoreadd = 100
+scoregrowth = 5
+
+fade = false
+
+function whenkillpeg() {
+alarm[1] = 1
+}
+
+alarm[0] = 230

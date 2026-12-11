@@ -16,9 +16,9 @@ draw_sprite(sammoslot, 0, room_width - 300, 210)
 draw_sprite(sammoslot, 0, room_width - 200, 210)
 draw_sprite(sammoslot, 0, room_width - 100, 210)
 ///////////////////////////////////////////
-if balls > 0 { draw_sprite(sbomb_UI, 0, room_width - 300, 210) }
-if balls > 1 { draw_sprite(sbomb_UI, 0, room_width - 200, 210) }
-if balls > 2 { draw_sprite(sbomb_UI, 0, room_width - 100, 210) }
+if balls > 0 { draw_sprite(ballsprite, 0, room_width - 300, 210) }
+if balls > 1 { draw_sprite(ballsprite, 0, room_width - 200, 210) }
+if balls > 2 { draw_sprite(ballsprite, 0, room_width - 100, 210) }
 ///////////////////////////////////////////
 
 draw_sprite(stimerframe, 0, 350, 180)
@@ -27,7 +27,7 @@ draw_set_colour(c_red)
 draw_text(room_width - 320, 435, "00:" + string(time) )
 ///////////////////////////////////////////
 
-draw_sprite(sabilityrender_zingaling, 0, room_width - 320, 550)
+draw_sprite(abilitysprite, 0, room_width - 320, 550)
 
 if ozingaling.abilitycan = false {
 draw_set_font(fontcooldown)

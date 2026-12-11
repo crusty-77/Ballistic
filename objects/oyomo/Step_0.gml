@@ -1,12 +1,16 @@
 if shooting { image_angle = point_direction(x, y, mouse_x, mouse_y) }
  else { image_angle = 0 }
  
-if keyboard_check_pressed(vk_space) and abilitycan {
+if keyboard_check_pressed(vk_space) and abilitycan and !ogame.gameover {
 abilitycan = false
 alarm[1] = abilitycooldown
 shattershard = true
-alarm[2] = 120 + (45*instance_number(oball))
+alarm[2] = 150
 instance_create_layer(x, y, layer, ocrystalUI)
+with oball { if oyomo.shattershard = true and launched = false
+	{ sprite_index = sshattershard shattershard = true }
+	}
+ogame.balls = 1
 }
 
 if sprite_index != idlesprite {

@@ -1,6 +1,28 @@
 if timer {
 time--
-if time <= 10 { playsound(soundtimer) }
-if time < 0 { room = Room_Title }
-alarm[1] = 60
+if time <= 10 {
+	playsound(soundtimer)
+	}
+if time = 5 { playsound(soundcountdown) }
+if time <= 5 {
+	musicpitch += 0.03
+	audio_sound_pitch(music, musicpitch)
+}
+if time < 0 {
+	
+	time = 0
+	canspawnball = false
+	instance_destroy(opeg)
+	instance_destroy(okillspegs)
+	audio_stop_all()
+	alarm[0] = -1
+	alarm[1] = -1
+	alarm[2] = -1
+	alarm[3] = -1
+	alarm[4] = -1
+	gameover = true
+	playmusic(musicgameover, 0, 9999)
+	instance_create_layer(x, y, layer, ogameover)
+	}
+if !gameover { alarm[1] = 60 }
 }
