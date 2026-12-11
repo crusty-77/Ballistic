@@ -17,7 +17,7 @@
         {"name":"g_Magnitude","type":0,"value":"15",},
         {"name":"g_ShakeSpeed","type":0,"value":"1",},
         {"name":"g_NoiseTexture","type":2,"value":"_filter_screenshake_noise",},
-      ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":false,},
+      ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_1D5C71E5","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_1D5C71E5","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":0.53100586,"scaleY":0.54785156,"spriteId":{"name":"smadeforgamblejam","path":"sprites/smadeforgamblejam/smadeforgamblejam.yy",},"x":1099.0,"y":-62.0,},
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_32B9CE1A","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_32B9CE1A","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"slogo","path":"sprites/slogo/slogo.yy",},"x":57.0,"y":-12.0,},
