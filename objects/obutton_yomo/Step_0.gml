@@ -12,7 +12,7 @@ if position_meeting(mouse_x, mouse_y, self) {
 		
 		odescriptionsquare.title = "YOMO"
 		odescriptionsquare.description =
-		"ABILITY- For a 2.5 second duration, all balls thrown become Shattershards, which burst into 3 balls when hitting a peg. Resets your ammo to 1 on use. (12 second cooldown)"
+		"ABILITY- For a 2.5 second duration, all balls thrown become Shattershards, which burst into 3 balls when hitting a peg. Resets your ammo to 1 on use. (17 second cooldown)"
 		playsound(sound_yomo)
 	}
 	

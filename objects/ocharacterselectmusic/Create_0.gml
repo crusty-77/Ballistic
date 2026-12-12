@@ -2,6 +2,7 @@ audio_stop_all()
 
 song1 = audio_play_sound(charselectbasic, 0, true)
 	audio_sound_loop(song1, true)
+	audio_sound_loop_start(song1, 1.35)
 	///////////////////////////////////
 song2 = audio_play_sound(charselectfrickface, 0, true)
 	audio_sound_loop(song2, true)

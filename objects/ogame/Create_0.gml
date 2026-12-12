@@ -1,3 +1,5 @@
+stringthing = "Hold/click m1 to charge, and release to fire!"
+
 points = 0
 scoreadd = 100
 pegpitch = 0.9
@@ -44,7 +46,7 @@ timer = true
 timeadd = 20
 pegamount = 20
 
-stage = 1
+stage = 0
 
 massacrecounter = 0
 

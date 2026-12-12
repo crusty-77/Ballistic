@@ -21,7 +21,7 @@ if time < 0 {
 	alarm[3] = -1
 	alarm[4] = -1
 	gameover = true
-	playmusic(musicgameover, 0, 9999)
+	playmusic(musicgameover, 2, 9999)
 	instance_create_layer(x, y, layer, ogameover)
 	}
 if !gameover { alarm[1] = 60 }

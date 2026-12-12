@@ -7,6 +7,7 @@ if position_meeting(mouse_x, mouse_y, self) {
 		
 		global.character = "carl"
 		ocharacterselectmusic.alarm[0] = 1
+		ocharacterpreviewthing.sprite_index = scarl_idle
 		
 		odescriptionsquare.title = "CARL"
 		odescriptionsquare.description =

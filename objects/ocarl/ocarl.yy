@@ -35,7 +35,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"scarl_idle",
+    "path":"sprites/scarl_idle/scarl_idle.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

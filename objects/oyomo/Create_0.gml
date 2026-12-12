@@ -4,7 +4,7 @@ idlesprite = syomo_idle
 chargesprite = szingaling_charge
 
 abilitycan = true
-abilitycooldown = 720
+abilitycooldown = 1020
 
 shake = false
 shakeamount = 0

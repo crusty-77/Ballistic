@@ -35,3 +35,7 @@ draw_set_color(c_white)
 draw_sprite(sabilityrender_cooldown, 0, room_width - 320, 550)
 draw_text((room_width - 175) - string_width(ozingaling.alarm[1]/60)/2, 610, ozingaling.alarm[1]/60)
 }
+
+if ozingaling.abilitycan = true {
+draw_sprite(sUIthingy, 0, 710, 220)
+}

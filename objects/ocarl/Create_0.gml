@@ -1,6 +1,6 @@
 shooting = false
-shootsprite = syomo_idle
-idlesprite = syomo_idle
+shootsprite = scarl_idle
+idlesprite = scarl_idle
 chargesprite = szingaling_charge
 
 abilitycan = true
