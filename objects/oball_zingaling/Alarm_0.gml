@@ -6,6 +6,7 @@ if chance = 1 {
 		ball.xspd = random_range(-7, 7)*xspd/7
 		ball.yspd = random_range(-3, -6)*-yspd/4.5
 		ball.gravenabled = true
+		ball.image_alpha = 1
 	}
 pegsgot++
 if pegsgot = 2 or pegsgot = 4 or pegsgot = 6 { ballstogive++ }

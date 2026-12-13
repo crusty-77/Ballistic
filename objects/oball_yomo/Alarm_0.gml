@@ -6,6 +6,7 @@ if gravenabled = false and shattershard {
 		ball.yspd = random_range(-3, -6)*-yspd/4.5
 		ball.gravenabled = true
 		ball.sprite_index = sball_yomo
+		ball.image_alpha = 1
 		sprite_index = sball_yomo
 	}
 }
