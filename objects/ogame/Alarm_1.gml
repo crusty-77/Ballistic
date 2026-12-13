@@ -24,10 +24,10 @@ if time < 0 {
 	playmusic(musicgameover, 2, 9999)
 	instance_create_layer(x, y, layer, ogameover)
 	
-	if global.character = "frickface" { global.score_frickface = totalscore }
-	if global.character = "yomo" { global.score_yomo = totalscore }
-	if global.character = "carl" { global.score_carl = totalscore }
-	if global.character = "zingaling" { global.score_zingaling = totalscore }
+	if global.character = "frickface" and totalscore > global.score_frickface { global.score_frickface = totalscore }
+	if global.character = "yomo" and totalscore > global.score_yomo { global.score_yomo = totalscore }
+	if global.character = "carl" and totalscore > global.score_carl { global.score_carl = totalscore }
+	if global.character = "zingaling" and totalscore > global.score_zingaling { global.score_zingaling = totalscore }
 	save()
 	
 	}
