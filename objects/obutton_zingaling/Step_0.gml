@@ -1,6 +1,15 @@
 if position_meeting(mouse_x, mouse_y, self) {
 	
 	button()
+	if !place_meeting(x, y, ocharacterselect_border) {
+		image_xscale = 1.1
+		image_yscale = 1.1
+		}
+	else {
+		image_xscale = 1
+		image_yscale = 1
+		audio_stop_sound(soundclick)
+		}
 	if mouse_check_button_pressed(mb_left) {
 		ocharacterselect_border.x = x
 		ocharacterselect_border.y = y
@@ -9,6 +18,7 @@ if position_meeting(mouse_x, mouse_y, self) {
 		ocharacterselectmusic.alarm[0] = 1
 		
 		ocharacterpreviewthing.sprite_index = szingaling_idle
+		ocharacterpreviewthing.highscore = global.score_zingaling
 		
 		odescriptionsquare.title = "ZINGALING"
 		odescriptionsquare.description =

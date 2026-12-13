@@ -27,7 +27,10 @@ abilitycooldown = 420
 
 shake = false
 shakeamount = 0
-ogxoffset = 64
-ogyoffset = 64
+
+sprite_index = chargesprite
+ogxoffset = sprite_xoffset
+ogyoffset = sprite_yoffset
+sprite_index = idlesprite
 
 ballmode = false

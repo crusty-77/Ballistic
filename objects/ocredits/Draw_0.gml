@@ -7,4 +7,4 @@ draw_text(x, y+seperate*3, "LOBO- composer/artist, designed Zingaling")
 draw_text(x, y+seperate*4, "BUG- artist, designed Frickface")
 draw_text(x, y+seperate*5, "KB- voices the announcer")
 
-draw_text(x, y+seperate*7, "want to support one of these people? click the plus next to their name!")
+draw_text(x, y+seperate*7, "want to support one of these people? click the icon next to their name!")

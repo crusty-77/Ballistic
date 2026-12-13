@@ -1,14 +1,17 @@
 shooting = false
-shootsprite = syomo_idle
+shootsprite = syomo_throw
 idlesprite = syomo_idle
-chargesprite = szingaling_charge
+chargesprite = syomo_charge
 
 abilitycan = true
 abilitycooldown = 1020
 
 shake = false
 shakeamount = 0
-ogxoffset = 64
-ogyoffset = 64
+
+sprite_index = chargesprite
+ogxoffset = sprite_xoffset
+ogyoffset = sprite_yoffset
+sprite_index = idlesprite
 
 shattershard = false

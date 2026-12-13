@@ -70,7 +70,13 @@ var scoreparticle = instance_create_layer(x, y, layer, ostyleparticle)
 	ogame.totalscore += 300
 	ogame.massacrecounter = 0
 	}
-}
+	
+if ogame.time <= 0 and instance_number(opeg) = 1 {
+	var scoreparticle = instance_create_layer(x, y, layer, ostyleparticle)
+	scoreparticle.points = 150
+	scoreparticle.style = "CLUTCH"
+		}
+	}
 }
 
 function pegcreate() {
@@ -149,8 +155,12 @@ if mouse_check_button_released(mb_left) and launched = false { //launch the ball
 	ozingaling.sprite_index = ozingaling.shootsprite
 	ozingaling.alarm[0] = 10
 	
+	image_alpha = 1
+	
 	audio_stop_sound(soundcharge)
 	playsound(soundthrow)
+	
+	ogame.stringthing = "You can have multiple balls onscreen, but your shots use ammo."
 	
 }
 
@@ -201,6 +211,7 @@ if comboamount = 3 {
 ///////////////////////////////////
 
 function ballcreate() {
+	image_alpha = 0
 	xspd = 0 //x speed
 yspd = 0 //y speed
 

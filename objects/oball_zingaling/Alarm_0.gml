@@ -9,3 +9,4 @@ if chance = 1 {
 	}
 pegsgot++
 if pegsgot = 2 or pegsgot = 4 or pegsgot = 6 { ballstogive++ }
+sprite_index = szingaling_ball

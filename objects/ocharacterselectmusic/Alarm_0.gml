@@ -33,3 +33,5 @@ switch global.character {
 	break;
 	
 }
+
+playsound(soundpoint)

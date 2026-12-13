@@ -23,7 +23,7 @@ else if launched = true {
 
 x += xspd
 y += yspd
-image_angle -= xspd*0.2
+image_angle = point_direction(x, y, x+xspd, y+yspd)
 
 if gravenabled { yspd += grav }
 

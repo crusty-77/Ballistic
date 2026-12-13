@@ -1,12 +1,14 @@
 shooting = false
-shootsprite = syomo_idle
+shootsprite = sfrickface_throw
 idlesprite = sfrickface_idle
-chargesprite = szingaling_charge
+chargesprite = sfrickface_charge
 
 abilitycan = true
 abilitycooldown = 600
 
 shake = false
 shakeamount = 0
-ogxoffset = 64
-ogyoffset = 64
+sprite_index = chargesprite
+ogxoffset = sprite_xoffset
+ogyoffset = sprite_yoffset
+sprite_index = idlesprite

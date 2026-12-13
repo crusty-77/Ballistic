@@ -23,6 +23,13 @@ if time < 0 {
 	gameover = true
 	playmusic(musicgameover, 2, 9999)
 	instance_create_layer(x, y, layer, ogameover)
+	
+	if global.character = "frickface" { global.score_frickface = totalscore }
+	if global.character = "yomo" { global.score_yomo = totalscore }
+	if global.character = "carl" { global.score_carl = totalscore }
+	if global.character = "zingaling" { global.score_zingaling = totalscore }
+	save()
+	
 	}
 if !gameover { alarm[1] = 60 }
 }
