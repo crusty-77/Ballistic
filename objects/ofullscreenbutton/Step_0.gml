@@ -10,4 +10,4 @@ if place_meeting(x, y, ocursor) {
 if mouse_check_button_pressed(mb_left) and place_meeting(x, y, ocursor) {
 	if window_get_fullscreen() = false { window_set_fullscreen(true) }
 	else { window_set_fullscreen(false) }
-	}
+}

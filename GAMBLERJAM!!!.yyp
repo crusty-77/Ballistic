@@ -161,6 +161,7 @@
     {"id":{"name":"scrystal_UI","path":"sprites/scrystal_UI/scrystal_UI.yy",},},
     {"id":{"name":"scursor","path":"sprites/scursor/scursor.yy",},},
     {"id":{"name":"sdescriptionsquare","path":"sprites/sdescriptionsquare/sdescriptionsquare.yy",},},
+    {"id":{"name":"sdoodle","path":"sprites/sdoodle/sdoodle.yy",},},
     {"id":{"name":"sexplosion","path":"sprites/sexplosion/sexplosion.yy",},},
     {"id":{"name":"sfakecursor","path":"sprites/sfakecursor/sfakecursor.yy",},},
     {"id":{"name":"sfrickface_charge","path":"sprites/sfrickface_charge/sfrickface_charge.yy",},},
